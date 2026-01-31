@@ -1,0 +1,3488 @@
+{
+  "generatedAt": "2026-01-31T22:45:45.729Z",
+  "stats": {
+    "totalProjects": 12,
+    "totalSessions": 519,
+    "totalCommits": 696,
+    "totalMessages": 8940,
+    "totalHours": 410.06,
+    "totalCost": 11364.87,
+    "firstActivity": "2024-12-25",
+    "lastActivity": "2026-01-30"
+  },
+  "sessions": [
+    {
+      "date": "2026-01-30",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 38,
+      "sessions": 3,
+      "estimatedHours": 1.25,
+      "cost": 153.17,
+      "firstActivity": "2026-01-30T19:14:05.537Z",
+      "lastActivity": "2026-01-30T22:36:29.462Z"
+    },
+    {
+      "date": "2026-01-28",
+      "project": "Dictate",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2026-01-28T12:32:20.000Z",
+      "lastActivity": "2026-01-28T12:32:20.000Z"
+    },
+    {
+      "date": "2026-01-27",
+      "project": "Dictate",
+      "commits": 5,
+      "messages": 279,
+      "sessions": 6,
+      "estimatedHours": 5.69,
+      "cost": 106.59,
+      "firstActivity": "2026-01-27T13:25:06.882Z",
+      "lastActivity": "2026-01-27T22:56:10.342Z"
+    },
+    {
+      "date": "2026-01-26",
+      "project": "Dictate",
+      "commits": 0,
+      "messages": 287,
+      "sessions": 1,
+      "estimatedHours": 4,
+      "cost": 163.77,
+      "firstActivity": "2026-01-26T23:57:10.969Z",
+      "lastActivity": "2026-01-27T03:57:10.969Z"
+    },
+    {
+      "date": "2026-01-24",
+      "project": "MyPipeline",
+      "commits": 3,
+      "messages": 47,
+      "sessions": 3,
+      "estimatedHours": 2.89,
+      "cost": 27.33,
+      "firstActivity": "2026-01-24T10:34:57.958Z",
+      "lastActivity": "2026-01-24T16:08:27.077Z"
+    },
+    {
+      "date": "2026-01-24",
+      "project": "claude-kanban",
+      "commits": 3,
+      "messages": 148,
+      "sessions": 20,
+      "estimatedHours": 2.42,
+      "cost": 90.72,
+      "firstActivity": "2026-01-24T08:53:28.263Z",
+      "lastActivity": "2026-01-24T16:10:12.126Z"
+    },
+    {
+      "date": "2026-01-23",
+      "project": "MyPipeline",
+      "commits": 8,
+      "messages": 427,
+      "sessions": 16,
+      "estimatedHours": 4.94,
+      "cost": 616.03,
+      "firstActivity": "2026-01-23T15:10:41.310Z",
+      "lastActivity": "2026-01-23T23:38:11.422Z"
+    },
+    {
+      "date": "2026-01-23",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 17,
+      "sessions": 1,
+      "estimatedHours": 0.81,
+      "cost": 11.56,
+      "firstActivity": "2026-01-23T08:38:41.317Z",
+      "lastActivity": "2026-01-23T09:27:00.362Z"
+    },
+    {
+      "date": "2026-01-23",
+      "project": "claude-kanban",
+      "commits": 3,
+      "messages": 20,
+      "sessions": 2,
+      "estimatedHours": 0.39,
+      "cost": 21.92,
+      "firstActivity": "2026-01-23T13:12:33.013Z",
+      "lastActivity": "2026-01-23T22:17:06.041Z"
+    },
+    {
+      "date": "2026-01-22",
+      "project": "MyPipeline",
+      "commits": 0,
+      "messages": 11,
+      "sessions": 3,
+      "estimatedHours": 0.2,
+      "cost": 8.82,
+      "firstActivity": "2026-01-22T10:24:13.559Z",
+      "lastActivity": "2026-01-22T10:36:10.221Z"
+    },
+    {
+      "date": "2026-01-22",
+      "project": "claude-kanban",
+      "commits": 5,
+      "messages": 284,
+      "sessions": 16,
+      "estimatedHours": 3.07,
+      "cost": 215.2,
+      "firstActivity": "2026-01-22T07:52:34.742Z",
+      "lastActivity": "2026-01-22T12:28:43.252Z"
+    },
+    {
+      "date": "2026-01-21",
+      "project": "MyPipeline",
+      "commits": 0,
+      "messages": 96,
+      "sessions": 25,
+      "estimatedHours": 1.41,
+      "cost": 51.04,
+      "firstActivity": "2026-01-21T00:10:04.329Z",
+      "lastActivity": "2026-01-21T22:26:32.195Z"
+    },
+    {
+      "date": "2026-01-21",
+      "project": "claude-kanban",
+      "commits": 7,
+      "messages": 584,
+      "sessions": 61,
+      "estimatedHours": 13.33,
+      "cost": 565.55,
+      "firstActivity": "2026-01-21T00:19:05.946Z",
+      "lastActivity": "2026-01-21T21:53:42.335Z"
+    },
+    {
+      "date": "2026-01-20",
+      "project": "MyPipeline",
+      "commits": 0,
+      "messages": 75,
+      "sessions": 16,
+      "estimatedHours": 0.47,
+      "cost": 25.81,
+      "firstActivity": "2026-01-20T22:51:16.143Z",
+      "lastActivity": "2026-01-20T23:41:30.998Z"
+    },
+    {
+      "date": "2026-01-20",
+      "project": "claude-kanban",
+      "commits": 3,
+      "messages": 264,
+      "sessions": 34,
+      "estimatedHours": 5.64,
+      "cost": 315.84,
+      "firstActivity": "2026-01-20T17:02:44.950Z",
+      "lastActivity": "2026-01-20T23:50:01.214Z"
+    },
+    {
+      "date": "2026-01-19",
+      "project": "MyPipeline",
+      "commits": 0,
+      "messages": 5,
+      "sessions": 2,
+      "estimatedHours": 0.08,
+      "cost": 3.64,
+      "firstActivity": "2026-01-19T21:40:16.924Z",
+      "lastActivity": "2026-01-19T21:45:17.257Z"
+    },
+    {
+      "date": "2026-01-19",
+      "project": "claude-kanban",
+      "commits": 0,
+      "messages": 29,
+      "sessions": 5,
+      "estimatedHours": 0.46,
+      "cost": 15.83,
+      "firstActivity": "2026-01-19T21:45:06.603Z",
+      "lastActivity": "2026-01-19T22:12:48.539Z"
+    },
+    {
+      "date": "2026-01-18",
+      "project": "claude-kanban",
+      "commits": 0,
+      "messages": 9,
+      "sessions": 1,
+      "estimatedHours": 0.24,
+      "cost": 7.7,
+      "firstActivity": "2026-01-18T21:08:53.011Z",
+      "lastActivity": "2026-01-18T21:23:24.449Z"
+    },
+    {
+      "date": "2026-01-17",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 142,
+      "sessions": 8,
+      "estimatedHours": 5.49,
+      "cost": 302,
+      "firstActivity": "2026-01-17T20:25:28.648Z",
+      "lastActivity": "2026-01-18T02:28:56.382Z"
+    },
+    {
+      "date": "2026-01-17",
+      "project": "claude-kanban",
+      "commits": 26,
+      "messages": 522,
+      "sessions": 34,
+      "estimatedHours": 12.1,
+      "cost": 317.15,
+      "firstActivity": "2026-01-17T00:56:18.307Z",
+      "lastActivity": "2026-01-18T00:30:06.962Z"
+    },
+    {
+      "date": "2026-01-16",
+      "project": "MyPipeline",
+      "commits": 8,
+      "messages": 54,
+      "sessions": 3,
+      "estimatedHours": 1.29,
+      "cost": 28.74,
+      "firstActivity": "2026-01-16T12:46:13.236Z",
+      "lastActivity": "2026-01-16T23:11:38.536Z"
+    },
+    {
+      "date": "2026-01-16",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 7,
+      "sessions": 1,
+      "estimatedHours": 0.13,
+      "cost": 2.77,
+      "firstActivity": "2026-01-16T12:16:05.871Z",
+      "lastActivity": "2026-01-16T12:24:06.485Z"
+    },
+    {
+      "date": "2026-01-16",
+      "project": "claude-kanban",
+      "commits": 10,
+      "messages": 666,
+      "sessions": 40,
+      "estimatedHours": 14.28,
+      "cost": 744.2,
+      "firstActivity": "2026-01-16T08:56:44.163Z",
+      "lastActivity": "2026-01-17T00:54:49.338Z"
+    },
+    {
+      "date": "2026-01-14",
+      "project": "ToDo",
+      "commits": 18,
+      "messages": 196,
+      "sessions": 6,
+      "estimatedHours": 4.6,
+      "cost": 240.84,
+      "firstActivity": "2026-01-14T10:13:50.548Z",
+      "lastActivity": "2026-01-14T15:10:32.876Z"
+    },
+    {
+      "date": "2026-01-14",
+      "project": "claude-kanban",
+      "commits": 5,
+      "messages": 391,
+      "sessions": 17,
+      "estimatedHours": 11.21,
+      "cost": 278.11,
+      "firstActivity": "2026-01-14T15:16:53.837Z",
+      "lastActivity": "2026-01-15T02:40:36.726Z"
+    },
+    {
+      "date": "2026-01-13",
+      "project": "claude-kanban",
+      "commits": 8,
+      "messages": 499,
+      "sessions": 29,
+      "estimatedHours": 12.71,
+      "cost": 436.85,
+      "firstActivity": "2026-01-13T00:02:39.382Z",
+      "lastActivity": "2026-01-13T17:44:15.677Z"
+    },
+    {
+      "date": "2026-01-12",
+      "project": "MyPipeline",
+      "commits": 3,
+      "messages": 227,
+      "sessions": 13,
+      "estimatedHours": 4.39,
+      "cost": 383.83,
+      "firstActivity": "2026-01-12T09:55:34.932Z",
+      "lastActivity": "2026-01-12T21:29:23.071Z"
+    },
+    {
+      "date": "2026-01-12",
+      "project": "claude-kanban",
+      "commits": 0,
+      "messages": 367,
+      "sessions": 6,
+      "estimatedHours": 6.19,
+      "cost": 357.25,
+      "firstActivity": "2026-01-12T18:35:15.347Z",
+      "lastActivity": "2026-01-13T00:56:21.550Z"
+    },
+    {
+      "date": "2026-01-11",
+      "project": "MyPipeline",
+      "commits": 0,
+      "messages": 13,
+      "sessions": 1,
+      "estimatedHours": 0.08,
+      "cost": 66.78,
+      "firstActivity": "2026-01-11T21:46:20.199Z",
+      "lastActivity": "2026-01-11T21:51:20.199Z"
+    },
+    {
+      "date": "2026-01-09",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 67,
+      "sessions": 4,
+      "estimatedHours": 4.45,
+      "cost": 217.17,
+      "firstActivity": "2026-01-09T00:12:10.707Z",
+      "lastActivity": "2026-01-09T17:10:51.110Z"
+    },
+    {
+      "date": "2026-01-08",
+      "project": "MyPipeline",
+      "commits": 0,
+      "messages": 2,
+      "sessions": 1,
+      "estimatedHours": 0.08,
+      "cost": 0,
+      "firstActivity": "2026-01-08T23:48:39.536Z",
+      "lastActivity": "2026-01-08T23:53:39.536Z"
+    },
+    {
+      "date": "2026-01-08",
+      "project": "ToDo",
+      "commits": 0,
+      "messages": 19,
+      "sessions": 1,
+      "estimatedHours": 1.1,
+      "cost": 26.97,
+      "firstActivity": "2026-01-08T21:15:48.319Z",
+      "lastActivity": "2026-01-08T22:22:02.169Z"
+    },
+    {
+      "date": "2026-01-07",
+      "project": "MyPipeline",
+      "commits": 6,
+      "messages": 195,
+      "sessions": 9,
+      "estimatedHours": 11.36,
+      "cost": 537.98,
+      "firstActivity": "2026-01-07T00:31:00.270Z",
+      "lastActivity": "2026-01-07T17:26:41.380Z"
+    },
+    {
+      "date": "2026-01-06",
+      "project": "MyPipeline",
+      "commits": 6,
+      "messages": 75,
+      "sessions": 4,
+      "estimatedHours": 3.73,
+      "cost": 56.17,
+      "firstActivity": "2026-01-06T10:38:25.227Z",
+      "lastActivity": "2026-01-06T22:22:50.368Z"
+    },
+    {
+      "date": "2026-01-06",
+      "project": "ToDo",
+      "commits": 0,
+      "messages": 5,
+      "sessions": 1,
+      "estimatedHours": 0.08,
+      "cost": 5.94,
+      "firstActivity": "2026-01-06T12:13:58.066Z",
+      "lastActivity": "2026-01-06T12:18:58.066Z"
+    },
+    {
+      "date": "2026-01-05",
+      "project": "MyPipeline",
+      "commits": 21,
+      "messages": 338,
+      "sessions": 21,
+      "estimatedHours": 3.79,
+      "cost": 756.1,
+      "firstActivity": "2026-01-05T08:27:59.786Z",
+      "lastActivity": "2026-01-05T22:49:57.810Z"
+    },
+    {
+      "date": "2026-01-05",
+      "project": "ToDo",
+      "commits": 0,
+      "messages": 7,
+      "sessions": 1,
+      "estimatedHours": 0.08,
+      "cost": 3.02,
+      "firstActivity": "2026-01-05T21:31:11.322Z",
+      "lastActivity": "2026-01-05T21:36:11.322Z"
+    },
+    {
+      "date": "2026-01-04",
+      "project": "MyPipeline",
+      "commits": 26,
+      "messages": 283,
+      "sessions": 12,
+      "estimatedHours": 4.82,
+      "cost": 688.68,
+      "firstActivity": "2026-01-04T11:57:42.472Z",
+      "lastActivity": "2026-01-04T23:51:19.821Z"
+    },
+    {
+      "date": "2026-01-03",
+      "project": "MyPipeline",
+      "commits": 12,
+      "messages": 216,
+      "sessions": 7,
+      "estimatedHours": 5.86,
+      "cost": 267.66,
+      "firstActivity": "2026-01-03T00:02:05.686Z",
+      "lastActivity": "2026-01-03T18:34:56.510Z"
+    },
+    {
+      "date": "2026-01-02",
+      "project": "MyPipeline",
+      "commits": 8,
+      "messages": 255,
+      "sessions": 10,
+      "estimatedHours": 4.47,
+      "cost": 607.93,
+      "firstActivity": "2026-01-02T10:22:46.790Z",
+      "lastActivity": "2026-01-02T23:11:42.410Z"
+    },
+    {
+      "date": "2026-01-01",
+      "project": "MyPipeline",
+      "commits": 13,
+      "messages": 288,
+      "sessions": 15,
+      "estimatedHours": 6.12,
+      "cost": 280.23,
+      "firstActivity": "2026-01-01T00:04:44.116Z",
+      "lastActivity": "2026-01-01T22:26:27.016Z"
+    },
+    {
+      "date": "2025-12-31",
+      "project": "MyPipeline",
+      "commits": 13,
+      "messages": 211,
+      "sessions": 11,
+      "estimatedHours": 7.84,
+      "cost": 146.47,
+      "firstActivity": "2025-12-31T07:48:20.559Z",
+      "lastActivity": "2025-12-31T18:57:22.418Z"
+    },
+    {
+      "date": "2025-12-30",
+      "project": "MyPipeline",
+      "commits": 18,
+      "messages": 211,
+      "sessions": 7,
+      "estimatedHours": 10.59,
+      "cost": 408.01,
+      "firstActivity": "2025-12-30T00:15:07.076Z",
+      "lastActivity": "2025-12-30T22:29:21.943Z"
+    },
+    {
+      "date": "2025-12-29",
+      "project": "MyPipeline",
+      "commits": 11,
+      "messages": 327,
+      "sessions": 16,
+      "estimatedHours": 4.72,
+      "cost": 487.93,
+      "firstActivity": "2025-12-29T08:17:20.654Z",
+      "lastActivity": "2025-12-29T22:30:13.654Z"
+    },
+    {
+      "date": "2025-12-28",
+      "project": "MyPipeline",
+      "commits": 13,
+      "messages": 334,
+      "sessions": 13,
+      "estimatedHours": 9.47,
+      "cost": 497.69,
+      "firstActivity": "2025-12-28T13:42:50.836Z",
+      "lastActivity": "2025-12-29T02:08:08.929Z"
+    },
+    {
+      "date": "2025-12-27",
+      "project": "MyPipeline",
+      "commits": 3,
+      "messages": 107,
+      "sessions": 3,
+      "estimatedHours": 4.77,
+      "cost": 456.73,
+      "firstActivity": "2025-12-27T12:29:52.859Z",
+      "lastActivity": "2025-12-27T18:44:44.764Z"
+    },
+    {
+      "date": "2025-12-26",
+      "project": "MyPipeline",
+      "commits": 8,
+      "messages": 212,
+      "sessions": 8,
+      "estimatedHours": 5.01,
+      "cost": 243.31,
+      "firstActivity": "2025-12-26T19:41:12.412Z",
+      "lastActivity": "2025-12-27T01:05:13.322Z"
+    },
+    {
+      "date": "2025-12-25",
+      "project": "MyPipeline",
+      "commits": 7,
+      "messages": 39,
+      "sessions": 1,
+      "estimatedHours": 1.42,
+      "cost": 31.65,
+      "firstActivity": "2025-12-25T09:46:17.786Z",
+      "lastActivity": "2025-12-25T11:11:47.469Z"
+    },
+    {
+      "date": "2025-12-24",
+      "project": "MyPipeline",
+      "commits": 3,
+      "messages": 45,
+      "sessions": 1,
+      "estimatedHours": 4,
+      "cost": 86.19,
+      "firstActivity": "2025-12-24T18:50:05.954Z",
+      "lastActivity": "2025-12-24T22:50:05.954Z"
+    },
+    {
+      "date": "2025-12-23",
+      "project": "MyPipeline",
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2.5,
+      "cost": 0,
+      "firstActivity": "2025-12-23T00:25:59.000Z",
+      "lastActivity": "2025-12-23T09:36:16.000Z"
+    },
+    {
+      "date": "2025-12-22",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-12-22T23:19:03.000Z",
+      "lastActivity": "2025-12-22T23:48:20.000Z"
+    },
+    {
+      "date": "2025-12-21",
+      "project": "MyPipeline",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-12-21T16:37:17.000Z",
+      "lastActivity": "2025-12-21T16:37:17.000Z"
+    },
+    {
+      "date": "2025-12-18",
+      "project": "MyPipeline",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-12-18T06:49:11.000Z",
+      "lastActivity": "2025-12-18T06:49:11.000Z"
+    },
+    {
+      "date": "2025-12-17",
+      "project": "MyPipeline",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-12-17T17:47:41.000Z",
+      "lastActivity": "2025-12-17T17:47:41.000Z"
+    },
+    {
+      "date": "2025-12-13",
+      "project": "MyPipeline",
+      "commits": 14,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 7,
+      "cost": 0,
+      "firstActivity": "2025-12-13T00:13:52.000Z",
+      "lastActivity": "2025-12-13T22:41:31.000Z"
+    },
+    {
+      "date": "2025-12-12",
+      "project": "MyPipeline",
+      "commits": 16,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 8,
+      "cost": 0,
+      "firstActivity": "2025-12-12T19:18:52.000Z",
+      "lastActivity": "2025-12-12T23:26:00.000Z"
+    },
+    {
+      "date": "2025-12-02",
+      "project": "MyPipeline",
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 6,
+      "cost": 0,
+      "firstActivity": "2025-12-02T14:13:43.000Z",
+      "lastActivity": "2025-12-02T21:05:09.000Z"
+    },
+    {
+      "date": "2025-12-01",
+      "project": "MyPipeline",
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 3.5,
+      "cost": 0,
+      "firstActivity": "2025-12-01T04:53:58.000Z",
+      "lastActivity": "2025-12-01T09:03:19.000Z"
+    },
+    {
+      "date": "2025-11-30",
+      "project": "MyPipeline",
+      "commits": 13,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 6.5,
+      "cost": 0,
+      "firstActivity": "2025-11-30T00:24:01.000Z",
+      "lastActivity": "2025-11-30T22:23:29.000Z"
+    },
+    {
+      "date": "2025-11-27",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-11-27T11:48:43.000Z",
+      "lastActivity": "2025-11-27T12:15:52.000Z"
+    },
+    {
+      "date": "2025-11-25",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-11-25T08:37:54.000Z",
+      "lastActivity": "2025-11-25T08:37:54.000Z"
+    },
+    {
+      "date": "2025-11-24",
+      "project": "MyPipeline",
+      "commits": 15,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 7.5,
+      "cost": 0,
+      "firstActivity": "2025-11-24T01:00:21.000Z",
+      "lastActivity": "2025-11-24T22:39:03.000Z"
+    },
+    {
+      "date": "2025-11-23",
+      "project": "MyPipeline",
+      "commits": 21,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 10.5,
+      "cost": 0,
+      "firstActivity": "2025-11-23T12:14:20.000Z",
+      "lastActivity": "2025-11-23T23:44:38.000Z"
+    },
+    {
+      "date": "2025-11-22",
+      "project": "MyPipeline",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-11-22T10:14:56.000Z",
+      "lastActivity": "2025-11-22T10:14:56.000Z"
+    },
+    {
+      "date": "2025-11-21",
+      "project": "MyPipeline",
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 6,
+      "cost": 0,
+      "firstActivity": "2025-11-21T15:00:46.000Z",
+      "lastActivity": "2025-11-21T21:09:42.000Z"
+    },
+    {
+      "date": "2025-11-20",
+      "project": "IAG API",
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2,
+      "cost": 0,
+      "firstActivity": "2025-11-20T20:27:54.000Z",
+      "lastActivity": "2025-11-20T22:12:14.000Z"
+    },
+    {
+      "date": "2025-11-18",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-11-18T06:50:24.000Z",
+      "lastActivity": "2025-11-18T06:50:24.000Z"
+    },
+    {
+      "date": "2025-11-17",
+      "project": "ToDo",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-11-17T18:31:46.000Z",
+      "lastActivity": "2025-11-17T18:47:31.000Z"
+    },
+    {
+      "date": "2025-11-02",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-11-02T06:48:47.000Z",
+      "lastActivity": "2025-11-02T14:12:20.000Z"
+    },
+    {
+      "date": "2025-11-01",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-11-01T11:18:52.000Z",
+      "lastActivity": "2025-11-01T12:40:07.000Z"
+    },
+    {
+      "date": "2025-10-24",
+      "project": "MyPipeline",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-10-24T18:05:07.000Z",
+      "lastActivity": "2025-10-24T23:52:49.000Z"
+    },
+    {
+      "date": "2025-10-23",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-10-23T06:29:38.000Z",
+      "lastActivity": "2025-10-23T06:29:38.000Z"
+    },
+    {
+      "date": "2025-10-22",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-10-22T21:02:03.000Z",
+      "lastActivity": "2025-10-22T21:02:03.000Z"
+    },
+    {
+      "date": "2025-10-19",
+      "project": "MyPipeline",
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2,
+      "cost": 0,
+      "firstActivity": "2025-10-19T00:40:47.000Z",
+      "lastActivity": "2025-10-19T01:41:43.000Z"
+    },
+    {
+      "date": "2025-10-18",
+      "project": "MyPipeline",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-10-18T21:17:37.000Z",
+      "lastActivity": "2025-10-18T21:17:37.000Z"
+    },
+    {
+      "date": "2025-10-15",
+      "project": "MyPipeline",
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2.5,
+      "cost": 0,
+      "firstActivity": "2025-10-15T08:16:17.000Z",
+      "lastActivity": "2025-10-15T11:24:37.000Z"
+    },
+    {
+      "date": "2025-10-14",
+      "project": "MyPipeline",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-10-14T18:32:43.000Z",
+      "lastActivity": "2025-10-14T23:02:02.000Z"
+    },
+    {
+      "date": "2025-10-13",
+      "project": "MyPipeline",
+      "commits": 31,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 15.5,
+      "cost": 0,
+      "firstActivity": "2025-10-13T19:24:20.000Z",
+      "lastActivity": "2025-10-13T23:13:43.000Z"
+    },
+    {
+      "date": "2025-10-12",
+      "project": "MyPipeline",
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 3.5,
+      "cost": 0,
+      "firstActivity": "2025-10-12T11:04:00.000Z",
+      "lastActivity": "2025-10-12T13:48:36.000Z"
+    },
+    {
+      "date": "2025-10-11",
+      "project": "MyPipeline",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-10-11T21:06:12.000Z",
+      "lastActivity": "2025-10-11T21:06:12.000Z"
+    },
+    {
+      "date": "2025-10-07",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-10-07T21:30:03.000Z",
+      "lastActivity": "2025-10-07T21:30:03.000Z"
+    },
+    {
+      "date": "2025-10-06",
+      "project": "MyPipeline",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-10-06T08:10:06.000Z",
+      "lastActivity": "2025-10-06T08:10:06.000Z"
+    },
+    {
+      "date": "2025-10-06",
+      "project": "ToDo",
+      "commits": 6,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 3,
+      "cost": 0,
+      "firstActivity": "2025-10-06T11:41:55.000Z",
+      "lastActivity": "2025-10-06T21:23:23.000Z"
+    },
+    {
+      "date": "2025-10-05",
+      "project": "MyPipeline",
+      "commits": 19,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 9.5,
+      "cost": 0,
+      "firstActivity": "2025-10-05T10:54:29.000Z",
+      "lastActivity": "2025-10-05T21:44:41.000Z"
+    },
+    {
+      "date": "2025-10-04",
+      "project": "MyPipeline",
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 6,
+      "cost": 0,
+      "firstActivity": "2025-10-04T00:09:01.000Z",
+      "lastActivity": "2025-10-04T23:12:29.000Z"
+    },
+    {
+      "date": "2025-10-03",
+      "project": "MyPipeline",
+      "commits": 23,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 11.5,
+      "cost": 0,
+      "firstActivity": "2025-10-03T07:00:41.000Z",
+      "lastActivity": "2025-10-03T23:40:56.000Z"
+    },
+    {
+      "date": "2025-10-02",
+      "project": "MyPipeline",
+      "commits": 11,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 5.5,
+      "cost": 0,
+      "firstActivity": "2025-10-02T06:22:12.000Z",
+      "lastActivity": "2025-10-02T21:26:03.000Z"
+    },
+    {
+      "date": "2025-10-01",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-10-01T13:36:03.000Z",
+      "lastActivity": "2025-10-01T14:08:26.000Z"
+    },
+    {
+      "date": "2025-09-27",
+      "project": "MyPipeline",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-09-27T22:05:09.000Z",
+      "lastActivity": "2025-09-27T22:42:26.000Z"
+    },
+    {
+      "date": "2025-08-25",
+      "project": "ToDo",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-08-25T08:21:50.000Z",
+      "lastActivity": "2025-08-25T14:25:05.000Z"
+    },
+    {
+      "date": "2025-08-20",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-08-20T11:46:59.000Z",
+      "lastActivity": "2025-08-20T11:46:59.000Z"
+    },
+    {
+      "date": "2025-08-20",
+      "project": "WebScriptSAP",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-08-20T11:45:53.000Z",
+      "lastActivity": "2025-08-20T11:46:41.000Z"
+    },
+    {
+      "date": "2025-08-19",
+      "project": "WebScriptSAP",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-08-19T07:44:47.000Z",
+      "lastActivity": "2025-08-19T07:44:47.000Z"
+    },
+    {
+      "date": "2025-08-14",
+      "project": "WebScriptSAP",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-08-14T14:55:52.000Z",
+      "lastActivity": "2025-08-14T16:59:26.000Z"
+    },
+    {
+      "date": "2025-08-13",
+      "project": "ToDo",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-08-13T20:30:13.000Z",
+      "lastActivity": "2025-08-13T22:14:46.000Z"
+    },
+    {
+      "date": "2025-08-09",
+      "project": "ToDo",
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2.5,
+      "cost": 0,
+      "firstActivity": "2025-08-09T07:46:52.000Z",
+      "lastActivity": "2025-08-09T07:55:08.000Z"
+    },
+    {
+      "date": "2025-08-08",
+      "project": "RoleGrouping",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-08-08T08:18:16.000Z",
+      "lastActivity": "2025-08-08T08:18:16.000Z"
+    },
+    {
+      "date": "2025-08-08",
+      "project": "ToDo",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-08-08T08:15:22.000Z",
+      "lastActivity": "2025-08-08T21:07:06.000Z"
+    },
+    {
+      "date": "2025-07-20",
+      "project": "Memory",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-07-20T17:51:53.000Z",
+      "lastActivity": "2025-07-20T17:51:53.000Z"
+    },
+    {
+      "date": "2025-07-20",
+      "project": "ToDo",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-07-20T17:52:03.000Z",
+      "lastActivity": "2025-07-20T21:08:32.000Z"
+    },
+    {
+      "date": "2025-07-19",
+      "project": "Memory",
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2,
+      "cost": 0,
+      "firstActivity": "2025-07-19T22:33:00.000Z",
+      "lastActivity": "2025-07-19T22:45:56.000Z"
+    },
+    {
+      "date": "2025-07-19",
+      "project": "Project Tracker",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-07-19T22:45:18.000Z",
+      "lastActivity": "2025-07-19T22:45:18.000Z"
+    },
+    {
+      "date": "2025-07-01",
+      "project": "Project Tracker",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-07-01T19:48:24.000Z",
+      "lastActivity": "2025-07-01T19:48:24.000Z"
+    },
+    {
+      "date": "2025-07-01",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-07-01T19:41:01.000Z",
+      "lastActivity": "2025-07-01T19:41:01.000Z"
+    },
+    {
+      "date": "2025-06-26",
+      "project": "ToDo",
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2,
+      "cost": 0,
+      "firstActivity": "2025-06-26T08:47:48.000Z",
+      "lastActivity": "2025-06-26T22:00:39.000Z"
+    },
+    {
+      "date": "2025-06-20",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-06-20T08:20:15.000Z",
+      "lastActivity": "2025-06-20T08:20:15.000Z"
+    },
+    {
+      "date": "2025-06-19",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-06-19T14:14:14.000Z",
+      "lastActivity": "2025-06-19T14:14:14.000Z"
+    },
+    {
+      "date": "2025-06-16",
+      "project": "WebScriptSAP",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-06-16T00:20:55.000Z",
+      "lastActivity": "2025-06-16T01:07:37.000Z"
+    },
+    {
+      "date": "2025-06-15",
+      "project": "WebScriptSAP",
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 2,
+      "cost": 0,
+      "firstActivity": "2025-06-15T15:11:44.000Z",
+      "lastActivity": "2025-06-15T22:34:29.000Z"
+    },
+    {
+      "date": "2025-06-14",
+      "project": "ToDo",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-06-14T15:44:42.000Z",
+      "lastActivity": "2025-06-14T15:44:42.000Z"
+    },
+    {
+      "date": "2025-06-14",
+      "project": "WebScriptSAP",
+      "commits": 13,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 6.5,
+      "cost": 0,
+      "firstActivity": "2025-06-14T14:39:04.000Z",
+      "lastActivity": "2025-06-14T22:56:03.000Z"
+    },
+    {
+      "date": "2025-06-04",
+      "project": "markdown-project",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-06-04T00:07:31.000Z",
+      "lastActivity": "2025-06-04T00:07:31.000Z"
+    },
+    {
+      "date": "2025-06-03",
+      "project": "ToDo",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-06-03T19:58:22.000Z",
+      "lastActivity": "2025-06-03T23:05:32.000Z"
+    },
+    {
+      "date": "2025-06-03",
+      "project": "markdown-project",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-06-03T22:52:17.000Z",
+      "lastActivity": "2025-06-03T23:26:10.000Z"
+    },
+    {
+      "date": "2025-06-02",
+      "project": "ToDo",
+      "commits": 9,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 4.5,
+      "cost": 0,
+      "firstActivity": "2025-06-02T08:18:52.000Z",
+      "lastActivity": "2025-06-02T16:02:49.000Z"
+    },
+    {
+      "date": "2025-06-02",
+      "project": "markdown-project",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-06-02T07:53:41.000Z",
+      "lastActivity": "2025-06-02T07:53:41.000Z"
+    },
+    {
+      "date": "2025-05-29",
+      "project": "markdown-project",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-05-29T20:55:31.000Z",
+      "lastActivity": "2025-05-29T20:55:31.000Z"
+    },
+    {
+      "date": "2025-05-26",
+      "project": "markdown-project",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-05-26T00:39:07.000Z",
+      "lastActivity": "2025-05-26T01:12:34.000Z"
+    },
+    {
+      "date": "2025-05-25",
+      "project": "markdown-project",
+      "commits": 11,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 5.5,
+      "cost": 0,
+      "firstActivity": "2025-05-25T00:35:19.000Z",
+      "lastActivity": "2025-05-25T21:58:36.000Z"
+    },
+    {
+      "date": "2025-05-18",
+      "project": "markdown-project",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-05-18T08:45:24.000Z",
+      "lastActivity": "2025-05-18T08:45:24.000Z"
+    },
+    {
+      "date": "2025-05-16",
+      "project": "User Trace Replication",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-05-16T22:33:51.000Z",
+      "lastActivity": "2025-05-16T22:33:51.000Z"
+    },
+    {
+      "date": "2025-05-16",
+      "project": "markdown-project",
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 3.5,
+      "cost": 0,
+      "firstActivity": "2025-05-16T22:54:19.000Z",
+      "lastActivity": "2025-05-16T23:51:25.000Z"
+    },
+    {
+      "date": "2025-05-11",
+      "project": "Authorization_Analysis",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-05-11T00:33:46.000Z",
+      "lastActivity": "2025-05-11T00:33:46.000Z"
+    },
+    {
+      "date": "2025-05-11",
+      "project": "RoleGrouping",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-05-11T00:04:14.000Z",
+      "lastActivity": "2025-05-11T00:54:36.000Z"
+    },
+    {
+      "date": "2025-05-10",
+      "project": "RoleGrouping",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-05-10T21:19:27.000Z",
+      "lastActivity": "2025-05-10T21:19:27.000Z"
+    },
+    {
+      "date": "2025-05-08",
+      "project": "Project Tracker",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-05-08T16:00:13.000Z",
+      "lastActivity": "2025-05-08T16:00:13.000Z"
+    },
+    {
+      "date": "2025-05-05",
+      "project": "Project Tracker",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-05-05T06:58:37.000Z",
+      "lastActivity": "2025-05-05T06:58:37.000Z"
+    },
+    {
+      "date": "2025-05-02",
+      "project": "Authorization_Analysis",
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1,
+      "cost": 0,
+      "firstActivity": "2025-05-02T22:39:12.000Z",
+      "lastActivity": "2025-05-02T22:42:11.000Z"
+    },
+    {
+      "date": "2025-05-02",
+      "project": "Project Tracker",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2025-05-02T21:45:09.000Z",
+      "lastActivity": "2025-05-02T21:58:29.000Z"
+    },
+    {
+      "date": "2025-05-01",
+      "project": "Authorization_Analysis",
+      "commits": 14,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 7,
+      "cost": 0,
+      "firstActivity": "2025-05-01T01:20:54.000Z",
+      "lastActivity": "2025-05-01T17:43:43.000Z"
+    },
+    {
+      "date": "2025-04-29",
+      "project": "IAG API",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-04-29T17:29:35.000Z",
+      "lastActivity": "2025-04-29T17:29:35.000Z"
+    },
+    {
+      "date": "2025-04-28",
+      "project": "IAG API",
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 3.5,
+      "cost": 0,
+      "firstActivity": "2025-04-28T21:58:30.000Z",
+      "lastActivity": "2025-04-28T22:15:04.000Z"
+    },
+    {
+      "date": "2025-04-20",
+      "project": "Project Tracker",
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 0.5,
+      "cost": 0,
+      "firstActivity": "2025-04-20T21:26:45.000Z",
+      "lastActivity": "2025-04-20T21:26:45.000Z"
+    },
+    {
+      "date": "2024-12-25",
+      "project": "markdown-project",
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "estimatedHours": 1.5,
+      "cost": 0,
+      "firstActivity": "2024-12-25T19:44:29.000Z",
+      "lastActivity": "2024-12-25T20:04:08.000Z"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2024-12-25",
+      "totalHours": 1.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-04-20",
+      "totalHours": 0.5,
+      "projects": [
+        "Project Tracker"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-04-28",
+      "totalHours": 3.5,
+      "projects": [
+        "IAG API"
+      ],
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-04-29",
+      "totalHours": 0.5,
+      "projects": [
+        "IAG API"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-01",
+      "totalHours": 7,
+      "projects": [
+        "Authorization_Analysis"
+      ],
+      "commits": 14,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-02",
+      "totalHours": 2.5,
+      "projects": [
+        "Authorization_Analysis",
+        "Project Tracker"
+      ],
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-05",
+      "totalHours": 0.5,
+      "projects": [
+        "Project Tracker"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-08",
+      "totalHours": 0.5,
+      "projects": [
+        "Project Tracker"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-10",
+      "totalHours": 0.5,
+      "projects": [
+        "RoleGrouping"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-11",
+      "totalHours": 2,
+      "projects": [
+        "Authorization_Analysis",
+        "RoleGrouping"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-16",
+      "totalHours": 4,
+      "projects": [
+        "User Trace Replication",
+        "markdown-project"
+      ],
+      "commits": 8,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-18",
+      "totalHours": 0.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-25",
+      "totalHours": 5.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 11,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-26",
+      "totalHours": 1.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-05-29",
+      "totalHours": 0.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-02",
+      "totalHours": 5,
+      "projects": [
+        "ToDo",
+        "markdown-project"
+      ],
+      "commits": 10,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-03",
+      "totalHours": 2,
+      "projects": [
+        "ToDo",
+        "markdown-project"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-04",
+      "totalHours": 0.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-14",
+      "totalHours": 7,
+      "projects": [
+        "ToDo",
+        "WebScriptSAP"
+      ],
+      "commits": 14,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-15",
+      "totalHours": 2,
+      "projects": [
+        "WebScriptSAP"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-16",
+      "totalHours": 1,
+      "projects": [
+        "WebScriptSAP"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-19",
+      "totalHours": 0.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-20",
+      "totalHours": 0.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-06-26",
+      "totalHours": 2,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-07-01",
+      "totalHours": 1,
+      "projects": [
+        "Project Tracker",
+        "ToDo"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-07-19",
+      "totalHours": 2.5,
+      "projects": [
+        "Memory",
+        "Project Tracker"
+      ],
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-07-20",
+      "totalHours": 2,
+      "projects": [
+        "Memory",
+        "ToDo"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-08-08",
+      "totalHours": 2,
+      "projects": [
+        "RoleGrouping",
+        "ToDo"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-08-09",
+      "totalHours": 2.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-08-13",
+      "totalHours": 1.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-08-14",
+      "totalHours": 1.5,
+      "projects": [
+        "WebScriptSAP"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-08-19",
+      "totalHours": 0.5,
+      "projects": [
+        "WebScriptSAP"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-08-20",
+      "totalHours": 2,
+      "projects": [
+        "ToDo",
+        "WebScriptSAP"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-08-25",
+      "totalHours": 1,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-09-27",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-01",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-02",
+      "totalHours": 5.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 11,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-03",
+      "totalHours": 11.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 23,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-04",
+      "totalHours": 6,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-05",
+      "totalHours": 9.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 19,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-06",
+      "totalHours": 3.5,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-07",
+      "totalHours": 0.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-11",
+      "totalHours": 0.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-12",
+      "totalHours": 3.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-13",
+      "totalHours": 15.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 31,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-14",
+      "totalHours": 1.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-15",
+      "totalHours": 2.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-18",
+      "totalHours": 0.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-19",
+      "totalHours": 2,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-22",
+      "totalHours": 0.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-23",
+      "totalHours": 0.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-10-24",
+      "totalHours": 1.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-01",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-02",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-17",
+      "totalHours": 1,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-18",
+      "totalHours": 0.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-20",
+      "totalHours": 2,
+      "projects": [
+        "IAG API"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-21",
+      "totalHours": 6,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-22",
+      "totalHours": 0.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-23",
+      "totalHours": 10.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 21,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-24",
+      "totalHours": 7.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 15,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-25",
+      "totalHours": 0.5,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-27",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-11-30",
+      "totalHours": 6.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 13,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-01",
+      "totalHours": 3.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 7,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-02",
+      "totalHours": 6,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-12",
+      "totalHours": 8,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 16,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-13",
+      "totalHours": 7,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 14,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-17",
+      "totalHours": 0.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-18",
+      "totalHours": 0.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-21",
+      "totalHours": 0.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-22",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-23",
+      "totalHours": 2.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2025-12-24",
+      "totalHours": 4,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 3,
+      "messages": 45,
+      "sessions": 1,
+      "cost": 86.19
+    },
+    {
+      "date": "2025-12-25",
+      "totalHours": 1.42,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 7,
+      "messages": 39,
+      "sessions": 1,
+      "cost": 31.65
+    },
+    {
+      "date": "2025-12-26",
+      "totalHours": 5.01,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 8,
+      "messages": 212,
+      "sessions": 8,
+      "cost": 243.31
+    },
+    {
+      "date": "2025-12-27",
+      "totalHours": 4.77,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 3,
+      "messages": 107,
+      "sessions": 3,
+      "cost": 456.73
+    },
+    {
+      "date": "2025-12-28",
+      "totalHours": 9.47,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 13,
+      "messages": 334,
+      "sessions": 13,
+      "cost": 497.69
+    },
+    {
+      "date": "2025-12-29",
+      "totalHours": 4.72,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 11,
+      "messages": 327,
+      "sessions": 16,
+      "cost": 487.93
+    },
+    {
+      "date": "2025-12-30",
+      "totalHours": 10.59,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 18,
+      "messages": 211,
+      "sessions": 7,
+      "cost": 408.01
+    },
+    {
+      "date": "2025-12-31",
+      "totalHours": 7.84,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 13,
+      "messages": 211,
+      "sessions": 11,
+      "cost": 146.47
+    },
+    {
+      "date": "2026-01-01",
+      "totalHours": 6.12,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 13,
+      "messages": 288,
+      "sessions": 15,
+      "cost": 280.23
+    },
+    {
+      "date": "2026-01-02",
+      "totalHours": 4.47,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 8,
+      "messages": 255,
+      "sessions": 10,
+      "cost": 607.93
+    },
+    {
+      "date": "2026-01-03",
+      "totalHours": 5.86,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 12,
+      "messages": 216,
+      "sessions": 7,
+      "cost": 267.66
+    },
+    {
+      "date": "2026-01-04",
+      "totalHours": 4.82,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 26,
+      "messages": 283,
+      "sessions": 12,
+      "cost": 688.68
+    },
+    {
+      "date": "2026-01-05",
+      "totalHours": 3.81,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 21,
+      "messages": 345,
+      "sessions": 22,
+      "cost": 759.12
+    },
+    {
+      "date": "2026-01-06",
+      "totalHours": 3.81,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 6,
+      "messages": 80,
+      "sessions": 5,
+      "cost": 62.11
+    },
+    {
+      "date": "2026-01-07",
+      "totalHours": 11.36,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 6,
+      "messages": 195,
+      "sessions": 9,
+      "cost": 537.98
+    },
+    {
+      "date": "2026-01-08",
+      "totalHours": 1.19,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 0,
+      "messages": 21,
+      "sessions": 2,
+      "cost": 26.97
+    },
+    {
+      "date": "2026-01-09",
+      "totalHours": 4.45,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 67,
+      "sessions": 4,
+      "cost": 217.17
+    },
+    {
+      "date": "2026-01-11",
+      "totalHours": 0.08,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 0,
+      "messages": 13,
+      "sessions": 1,
+      "cost": 66.78
+    },
+    {
+      "date": "2026-01-12",
+      "totalHours": 9.91,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban"
+      ],
+      "commits": 3,
+      "messages": 594,
+      "sessions": 19,
+      "cost": 741.08
+    },
+    {
+      "date": "2026-01-13",
+      "totalHours": 12.71,
+      "projects": [
+        "claude-kanban"
+      ],
+      "commits": 8,
+      "messages": 499,
+      "sessions": 29,
+      "cost": 436.85
+    },
+    {
+      "date": "2026-01-14",
+      "totalHours": 15.8,
+      "projects": [
+        "ToDo",
+        "claude-kanban"
+      ],
+      "commits": 23,
+      "messages": 587,
+      "sessions": 23,
+      "cost": 518.95
+    },
+    {
+      "date": "2026-01-16",
+      "totalHours": 14.92,
+      "projects": [
+        "MyPipeline",
+        "ToDo",
+        "claude-kanban"
+      ],
+      "commits": 19,
+      "messages": 727,
+      "sessions": 44,
+      "cost": 775.71
+    },
+    {
+      "date": "2026-01-17",
+      "totalHours": 14.16,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban"
+      ],
+      "commits": 28,
+      "messages": 664,
+      "sessions": 42,
+      "cost": 619.15
+    },
+    {
+      "date": "2026-01-18",
+      "totalHours": 0.24,
+      "projects": [
+        "claude-kanban"
+      ],
+      "commits": 0,
+      "messages": 9,
+      "sessions": 1,
+      "cost": 7.7
+    },
+    {
+      "date": "2026-01-19",
+      "totalHours": 0.54,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban"
+      ],
+      "commits": 0,
+      "messages": 34,
+      "sessions": 7,
+      "cost": 19.47
+    },
+    {
+      "date": "2026-01-20",
+      "totalHours": 5.86,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban"
+      ],
+      "commits": 3,
+      "messages": 339,
+      "sessions": 50,
+      "cost": 341.65
+    },
+    {
+      "date": "2026-01-21",
+      "totalHours": 13.7,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban"
+      ],
+      "commits": 7,
+      "messages": 680,
+      "sessions": 86,
+      "cost": 616.59
+    },
+    {
+      "date": "2026-01-22",
+      "totalHours": 3.21,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban"
+      ],
+      "commits": 5,
+      "messages": 295,
+      "sessions": 19,
+      "cost": 224.02
+    },
+    {
+      "date": "2026-01-23",
+      "totalHours": 6.05,
+      "projects": [
+        "MyPipeline",
+        "ToDo",
+        "claude-kanban"
+      ],
+      "commits": 12,
+      "messages": 464,
+      "sessions": 19,
+      "cost": 649.51
+    },
+    {
+      "date": "2026-01-24",
+      "totalHours": 5.23,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban"
+      ],
+      "commits": 6,
+      "messages": 195,
+      "sessions": 23,
+      "cost": 118.05
+    },
+    {
+      "date": "2026-01-26",
+      "totalHours": 4,
+      "projects": [
+        "Dictate"
+      ],
+      "commits": 0,
+      "messages": 287,
+      "sessions": 1,
+      "cost": 163.77
+    },
+    {
+      "date": "2026-01-27",
+      "totalHours": 5.69,
+      "projects": [
+        "Dictate"
+      ],
+      "commits": 5,
+      "messages": 279,
+      "sessions": 6,
+      "cost": 106.59
+    },
+    {
+      "date": "2026-01-28",
+      "totalHours": 0.5,
+      "projects": [
+        "Dictate"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0
+    },
+    {
+      "date": "2026-01-30",
+      "totalHours": 1.25,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 1,
+      "messages": 38,
+      "sessions": 3,
+      "cost": 153.17
+    }
+  ],
+  "weekly": [
+    {
+      "weekStart": "2024-12-22",
+      "totalHours": 1.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-04-20",
+      "totalHours": 0.5,
+      "projects": [
+        "Project Tracker"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-04-27",
+      "totalHours": 13.5,
+      "projects": [
+        "IAG API",
+        "Authorization_Analysis",
+        "Project Tracker"
+      ],
+      "commits": 27,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 4
+    },
+    {
+      "weekStart": "2025-05-04",
+      "totalHours": 1.5,
+      "projects": [
+        "Project Tracker",
+        "RoleGrouping"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3
+    },
+    {
+      "weekStart": "2025-05-11",
+      "totalHours": 6,
+      "projects": [
+        "Authorization_Analysis",
+        "RoleGrouping",
+        "User Trace Replication",
+        "markdown-project"
+      ],
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 2
+    },
+    {
+      "weekStart": "2025-05-18",
+      "totalHours": 0.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-05-25",
+      "totalHours": 7.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 15,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3
+    },
+    {
+      "weekStart": "2025-06-01",
+      "totalHours": 7.5,
+      "projects": [
+        "ToDo",
+        "markdown-project"
+      ],
+      "commits": 15,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3
+    },
+    {
+      "weekStart": "2025-06-08",
+      "totalHours": 7,
+      "projects": [
+        "ToDo",
+        "WebScriptSAP"
+      ],
+      "commits": 14,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-06-15",
+      "totalHours": 4,
+      "projects": [
+        "WebScriptSAP",
+        "ToDo"
+      ],
+      "commits": 8,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 4
+    },
+    {
+      "weekStart": "2025-06-22",
+      "totalHours": 2,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-06-29",
+      "totalHours": 1,
+      "projects": [
+        "Project Tracker",
+        "ToDo"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-07-13",
+      "totalHours": 2.5,
+      "projects": [
+        "Memory",
+        "Project Tracker"
+      ],
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-07-20",
+      "totalHours": 2,
+      "projects": [
+        "Memory",
+        "ToDo"
+      ],
+      "commits": 4,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-08-03",
+      "totalHours": 4.5,
+      "projects": [
+        "RoleGrouping",
+        "ToDo"
+      ],
+      "commits": 9,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 2
+    },
+    {
+      "weekStart": "2025-08-10",
+      "totalHours": 3,
+      "projects": [
+        "ToDo",
+        "WebScriptSAP"
+      ],
+      "commits": 6,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 2
+    },
+    {
+      "weekStart": "2025-08-17",
+      "totalHours": 2.5,
+      "projects": [
+        "WebScriptSAP",
+        "ToDo"
+      ],
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 2
+    },
+    {
+      "weekStart": "2025-08-24",
+      "totalHours": 1,
+      "projects": [
+        "ToDo"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-09-21",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-09-28",
+      "totalHours": 24,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 48,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 4
+    },
+    {
+      "weekStart": "2025-10-05",
+      "totalHours": 14,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 28,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 4
+    },
+    {
+      "weekStart": "2025-10-12",
+      "totalHours": 23.5,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 47,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 5
+    },
+    {
+      "weekStart": "2025-10-19",
+      "totalHours": 4.5,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 9,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 4
+    },
+    {
+      "weekStart": "2025-10-26",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-11-02",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "weekStart": "2025-11-16",
+      "totalHours": 10,
+      "projects": [
+        "ToDo",
+        "IAG API",
+        "MyPipeline"
+      ],
+      "commits": 20,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 5
+    },
+    {
+      "weekStart": "2025-11-23",
+      "totalHours": 19.5,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 39,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 4
+    },
+    {
+      "weekStart": "2025-11-30",
+      "totalHours": 16,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 32,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3
+    },
+    {
+      "weekStart": "2025-12-07",
+      "totalHours": 15,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 30,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 2
+    },
+    {
+      "weekStart": "2025-12-14",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 2
+    },
+    {
+      "weekStart": "2025-12-21",
+      "totalHours": 19.2,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 29,
+      "messages": 403,
+      "sessions": 13,
+      "cost": 817.88,
+      "daysWorked": 7
+    },
+    {
+      "weekStart": "2025-12-28",
+      "totalHours": 49.07,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 88,
+      "messages": 1842,
+      "sessions": 79,
+      "cost": 2695.92,
+      "daysWorked": 7
+    },
+    {
+      "weekStart": "2026-01-04",
+      "totalHours": 29.44,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 61,
+      "messages": 991,
+      "sessions": 54,
+      "cost": 2292.03,
+      "daysWorked": 6
+    },
+    {
+      "weekStart": "2026-01-11",
+      "totalHours": 67.58,
+      "projects": [
+        "MyPipeline",
+        "claude-kanban",
+        "ToDo"
+      ],
+      "commits": 81,
+      "messages": 3084,
+      "sessions": 158,
+      "cost": 3158.52,
+      "daysWorked": 6
+    },
+    {
+      "weekStart": "2026-01-18",
+      "totalHours": 34.83,
+      "projects": [
+        "claude-kanban",
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 33,
+      "messages": 2016,
+      "sessions": 205,
+      "cost": 1976.99,
+      "daysWorked": 7
+    },
+    {
+      "weekStart": "2026-01-25",
+      "totalHours": 11.44,
+      "projects": [
+        "Dictate",
+        "ToDo"
+      ],
+      "commits": 7,
+      "messages": 604,
+      "sessions": 10,
+      "cost": 423.53,
+      "daysWorked": 4
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2024-12",
+      "totalHours": 1.5,
+      "projects": [
+        "markdown-project"
+      ],
+      "commits": 3,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "month": "2025-04",
+      "totalHours": 4.5,
+      "projects": [
+        "Project Tracker",
+        "IAG API"
+      ],
+      "commits": 9,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3
+    },
+    {
+      "month": "2025-05",
+      "totalHours": 25,
+      "projects": [
+        "Authorization_Analysis",
+        "Project Tracker",
+        "RoleGrouping",
+        "User Trace Replication",
+        "markdown-project"
+      ],
+      "commits": 50,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 11
+    },
+    {
+      "month": "2025-06",
+      "totalHours": 20.5,
+      "projects": [
+        "ToDo",
+        "markdown-project",
+        "WebScriptSAP"
+      ],
+      "commits": 41,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 9
+    },
+    {
+      "month": "2025-07",
+      "totalHours": 5.5,
+      "projects": [
+        "Project Tracker",
+        "ToDo",
+        "Memory"
+      ],
+      "commits": 11,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3
+    },
+    {
+      "month": "2025-08",
+      "totalHours": 11,
+      "projects": [
+        "RoleGrouping",
+        "ToDo",
+        "WebScriptSAP"
+      ],
+      "commits": 22,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 7
+    },
+    {
+      "month": "2025-09",
+      "totalHours": 1,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 2,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1
+    },
+    {
+      "month": "2025-10",
+      "totalHours": 66,
+      "projects": [
+        "MyPipeline",
+        "ToDo"
+      ],
+      "commits": 132,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 17
+    },
+    {
+      "month": "2025-11",
+      "totalHours": 38,
+      "projects": [
+        "MyPipeline",
+        "ToDo",
+        "IAG API"
+      ],
+      "commits": 76,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 12
+    },
+    {
+      "month": "2025-12",
+      "totalHours": 77.32,
+      "projects": [
+        "MyPipeline"
+      ],
+      "commits": 135,
+      "messages": 1486,
+      "sessions": 60,
+      "cost": 2357.98,
+      "daysWorked": 17
+    },
+    {
+      "month": "2026-01",
+      "totalHours": 159.74,
+      "projects": [
+        "MyPipeline",
+        "ToDo",
+        "claude-kanban",
+        "Dictate"
+      ],
+      "commits": 215,
+      "messages": 7454,
+      "sessions": 459,
+      "cost": 9006.89,
+      "daysWorked": 26
+    }
+  ],
+  "projects": [
+    {
+      "project": "MyPipeline",
+      "totalHours": 239.74,
+      "commits": 446,
+      "messages": 4302,
+      "sessions": 233,
+      "cost": 7283.92,
+      "daysWorked": 59,
+      "firstActivity": "2025-09-27",
+      "lastActivity": "2026-01-24",
+      "codeStats": {
+        "lines": 129852,
+        "files": 381
+      }
+    },
+    {
+      "project": "claude-kanban",
+      "totalHours": 82.04,
+      "commits": 70,
+      "messages": 3783,
+      "sessions": 265,
+      "cost": 3366.32,
+      "daysWorked": 12,
+      "firstActivity": "2026-01-12",
+      "lastActivity": "2026-01-24",
+      "codeStats": {
+        "lines": 22675,
+        "files": 133
+      }
+    },
+    {
+      "project": "ToDo",
+      "totalHours": 32.55,
+      "commits": 70,
+      "messages": 289,
+      "sessions": 14,
+      "cost": 444.27,
+      "daysWorked": 27,
+      "firstActivity": "2025-06-02",
+      "lastActivity": "2026-01-30",
+      "codeStats": {
+        "lines": 12466,
+        "files": 39
+      }
+    },
+    {
+      "project": "markdown-project",
+      "totalHours": 15,
+      "commits": 30,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 9,
+      "firstActivity": "2024-12-25",
+      "lastActivity": "2025-06-04",
+      "codeStats": {
+        "lines": 3554,
+        "files": 5
+      }
+    },
+    {
+      "project": "WebScriptSAP",
+      "totalHours": 13,
+      "commits": 26,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 6,
+      "firstActivity": "2025-06-14",
+      "lastActivity": "2025-08-20",
+      "codeStats": {
+        "lines": 7053,
+        "files": 20
+      }
+    },
+    {
+      "project": "Dictate",
+      "totalHours": 10.19,
+      "commits": 6,
+      "messages": 566,
+      "sessions": 7,
+      "cost": 270.36,
+      "daysWorked": 3,
+      "firstActivity": "2026-01-26",
+      "lastActivity": "2026-01-28",
+      "codeStats": {
+        "lines": 3407,
+        "files": 21
+      }
+    },
+    {
+      "project": "Authorization_Analysis",
+      "totalHours": 8.5,
+      "commits": 17,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3,
+      "firstActivity": "2025-05-01",
+      "lastActivity": "2025-05-11",
+      "codeStats": {
+        "lines": 2284,
+        "files": 11
+      }
+    },
+    {
+      "project": "IAG API",
+      "totalHours": 6,
+      "commits": 12,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3,
+      "firstActivity": "2025-04-28",
+      "lastActivity": "2025-11-20",
+      "codeStats": {
+        "lines": 1708,
+        "files": 6
+      }
+    },
+    {
+      "project": "Project Tracker",
+      "totalHours": 4,
+      "commits": 8,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 6,
+      "firstActivity": "2025-04-20",
+      "lastActivity": "2025-07-19",
+      "codeStats": {
+        "lines": 2354,
+        "files": 11
+      }
+    },
+    {
+      "project": "Memory",
+      "totalHours": 2.5,
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 2,
+      "firstActivity": "2025-07-19",
+      "lastActivity": "2025-07-20",
+      "codeStats": {
+        "lines": 1655,
+        "files": 14
+      }
+    },
+    {
+      "project": "RoleGrouping",
+      "totalHours": 2.5,
+      "commits": 5,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 3,
+      "firstActivity": "2025-05-10",
+      "lastActivity": "2025-08-08",
+      "codeStats": {
+        "lines": 1356,
+        "files": 38
+      }
+    },
+    {
+      "project": "User Trace Replication",
+      "totalHours": 0.5,
+      "commits": 1,
+      "messages": 0,
+      "sessions": 0,
+      "cost": 0,
+      "daysWorked": 1,
+      "firstActivity": "2025-05-16",
+      "lastActivity": "2025-05-16",
+      "codeStats": {
+        "lines": 0,
+        "files": 0
+      }
+    }
+  ]
+}
