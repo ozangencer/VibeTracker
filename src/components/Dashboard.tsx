@@ -3,6 +3,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Button } from '@/components/ui/button';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
+import { Checkbox } from '@/components/ui/checkbox';
 import { StatsCards } from './StatsCards';
 import { DailyChart } from './DailyChart';
 import { WeeklyTrend } from './WeeklyTrend';
@@ -23,6 +24,8 @@ interface DashboardProps {
 export function Dashboard({ data, onOpenSettings, onSync }: DashboardProps) {
   const [selectedProject, setSelectedProject] = useState<string | null>(null);
   const [syncing, setSyncing] = useState(false);
+  const [showHours, setShowHours] = useState(true);
+  const [showCommits, setShowCommits] = useState(true);
   const filteredData = useFilteredData(data, selectedProject);
 
   const handleProjectChange = (value: string) => {
@@ -99,22 +102,52 @@ export function Dashboard({ data, onOpenSettings, onSync }: DashboardProps) {
         <StatsCards stats={filteredData.stats} />
 
         <Tabs defaultValue="daily" className="space-y-4">
-          <TabsList>
-            <TabsTrigger value="daily">Daily</TabsTrigger>
-            <TabsTrigger value="weekly">Weekly</TabsTrigger>
-            <TabsTrigger value="monthly">Monthly</TabsTrigger>
-          </TabsList>
+          <div className="flex items-center justify-between">
+            <TabsList>
+              <TabsTrigger value="daily">Daily</TabsTrigger>
+              <TabsTrigger value="monthly">Monthly</TabsTrigger>
+              <TabsTrigger value="weekly">Weekly (Time-Series)</TabsTrigger>
+            </TabsList>
+            <div className="flex items-center gap-4">
+              <label className="flex items-center gap-2 text-sm cursor-pointer">
+                <Checkbox
+                  checked={showHours}
+                  onCheckedChange={(checked) => setShowHours(checked === true)}
+                />
+                <span>Hours</span>
+              </label>
+              <label className="flex items-center gap-2 text-sm cursor-pointer">
+                <Checkbox
+                  checked={showCommits}
+                  onCheckedChange={(checked) => setShowCommits(checked === true)}
+                />
+                <span>Commits</span>
+              </label>
+            </div>
+          </div>
 
           <TabsContent value="daily" className="space-y-4">
-            <DailyChart data={filteredData.daily} days={30} />
+            <DailyChart
+              sessions={filteredData.sessions}
+              projects={data.projects}
+              days={30}
+              showHours={showHours}
+              showCommits={showCommits}
+            />
+          </TabsContent>
+
+          <TabsContent value="monthly" className="space-y-4">
+            <MonthlyChart
+              sessions={filteredData.sessions}
+              projects={data.projects}
+              months={12}
+              showHours={showHours}
+              showCommits={showCommits}
+            />
           </TabsContent>
 
           <TabsContent value="weekly" className="space-y-4">
             <WeeklyTrend data={filteredData.weekly} weeks={12} />
-          </TabsContent>
-
-          <TabsContent value="monthly" className="space-y-4">
-            <MonthlyChart data={filteredData.monthly} months={12} />
           </TabsContent>
         </Tabs>
 

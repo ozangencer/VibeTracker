@@ -148,7 +148,7 @@ export function ProjectBreakdown({ data }: ProjectBreakdownProps) {
 
             {/* Project rows */}
             <div className="space-y-0.5">
-              {data.slice(0, 8).map((project, index) => (
+              {data.map((project, index) => (
                 <div
                   key={project.project}
                   className="flex items-center gap-1 py-1 px-1 rounded hover:bg-muted/50 transition-colors"

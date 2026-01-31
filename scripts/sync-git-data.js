@@ -65,7 +65,6 @@ function getGitReposFromFolder(folderConfig) {
       // mode === 'children': each subfolder is a separate project
       const items = readdirSync(basePath);
       for (const item of items) {
-        if (item === 'VibeTracker') continue;
         const fullPath = join(basePath, item);
         try {
           const stat = statSync(fullPath);
@@ -223,17 +222,87 @@ function getGitCommits(repoPath) {
   }
 }
 
+function parseJsonlFile(filePath) {
+  try {
+    const content = readFileSync(filePath, 'utf-8');
+    const lines = content.trim().split('\n');
+
+    let firstTimestamp = null;
+    let lastTimestamp = null;
+    let messageCount = 0;
+    let isSidechain = false;
+
+    for (const line of lines) {
+      try {
+        const data = JSON.parse(line);
+
+        // Check for sidechain
+        if (data.type === 'summary' && data.isSidechain) {
+          isSidechain = true;
+        }
+
+        // Count user messages
+        if (data.type === 'user') {
+          messageCount++;
+        }
+
+        // Track timestamps
+        if (data.timestamp) {
+          const ts = new Date(data.timestamp);
+          if (!firstTimestamp || ts < firstTimestamp) {
+            firstTimestamp = ts;
+          }
+          if (!lastTimestamp || ts > lastTimestamp) {
+            lastTimestamp = ts;
+          }
+        }
+      } catch {
+        // Skip invalid JSON lines
+      }
+    }
+
+    return {
+      firstTimestamp,
+      lastTimestamp,
+      messageCount,
+      isSidechain
+    };
+  } catch {
+    return null;
+  }
+}
+
 function getClaudeSessions(projectPath) {
   const claudeFolderName = `-${projectPath.replace(/\//g, '-').substring(1)}`;
-  const sessionIndexPath = join(CLAUDE_PROJECTS_PATH, claudeFolderName, 'sessions-index.json');
+  const claudeFolder = join(CLAUDE_PROJECTS_PATH, claudeFolderName);
 
-  if (!existsSync(sessionIndexPath)) {
+  if (!existsSync(claudeFolder)) {
     return [];
   }
 
   try {
-    const data = JSON.parse(readFileSync(sessionIndexPath, 'utf-8'));
-    return data.entries || [];
+    const files = readdirSync(claudeFolder);
+    const sessions = [];
+
+    for (const file of files) {
+      if (!file.endsWith('.jsonl')) continue;
+
+      const fullPath = join(claudeFolder, file);
+      const parsed = parseJsonlFile(fullPath);
+
+      if (parsed && parsed.firstTimestamp && parsed.lastTimestamp) {
+        sessions.push({
+          sessionId: file.replace('.jsonl', ''),
+          fullPath,
+          created: parsed.firstTimestamp.toISOString(),
+          modified: parsed.lastTimestamp.toISOString(),
+          messageCount: parsed.messageCount,
+          isSidechain: parsed.isSidechain
+        });
+      }
+    }
+
+    return sessions;
   } catch {
     return [];
   }
