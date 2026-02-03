@@ -19,7 +19,14 @@ const COLORS = [
 
 export function ActivityTimeline({ sessions, projects = [], limit = 10 }: ActivityTimelineProps) {
   const recentSessions = useMemo(() => {
-    return sessions.slice(0, limit);
+    return [...sessions]
+      .sort((a, b) => {
+        // Sort by lastActivity descending (most recent first)
+        const aTime = a.lastActivity ? new Date(a.lastActivity).getTime() : 0;
+        const bTime = b.lastActivity ? new Date(b.lastActivity).getTime() : 0;
+        return bTime - aTime;
+      })
+      .slice(0, limit);
   }, [sessions, limit]);
 
   // Create a map of project name to color based on hours ranking
